@@ -64,7 +64,7 @@ Demonstrates system functionality by creating five `Student` instances, updating
 
 ## D. Screenshots
 
-*(Place your terminal output screenshots inside `docs/screenshots/` and link them below)*
+
 
 ```markdown
 ![Program Output](docs/screenshots/output.png)
